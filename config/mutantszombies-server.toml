@@ -1,0 +1,62 @@
+#If true, Blister Zombies will spawn naturally | default: true
+blisterZombiesSpawnNaturally = true
+#If true, Crawlers will spawn naturally | default: true
+crawlersSpawnNaturally = true
+#If true, Spitter Zombies will spawn naturally | default: true
+spitterZombiesSpawnNaturally = true
+#If true, Zombie Brutes will spawn naturally | default: true
+zombieBrutesSpawnNaturally = true
+#If true, Split Head Zombies will spawn naturally | default: true
+splitHeadZombieSpawnNaturally = true
+#If true, Mutant Brutes will spawn naturally | default: true
+mutantBrutesSpawnNaturally = true
+#If true, Rotten Mutants will spawn naturally | default: true
+rottenMutantsSpawnNaturally = true
+#If true, Mutant Zombies will spawn naturally | default: true
+mutantZombieSpawnNaturally = true
+#Spawn weight for Blister Zombies (higher = more common, 0 = no natural spawning, needs a world restart) | default: 12
+# Default: 12
+# Range: 0 ~ 1000
+blisterZombiesSpawnWeight = 12
+#Spawn weight for Crawlers (higher = more common, 0 = no natural spawning, needs a world restart) | default: 15
+# Default: 15
+# Range: 0 ~ 1000
+crawlersSpawnWeight = 15
+#Spawn weight for Spitters (higher = more common, 0 = no natural spawning, needs a world restart) | default: 9
+# Default: 9
+# Range: 0 ~ 1000
+spittersSpawnWeight = 9
+#Spawn weight for Zombie Brutes (higher = more common, 0 = no natural spawning, needs a world restart) | default: 8
+# Default: 8
+# Range: 0 ~ 1000
+zombieBrutesSpawnWeight = 8
+#Spawn weight for Split Head Zombies (higher = more common, 0 = no natural spawning, needs a world restart) | default: 12
+# Default: 12
+# Range: 0 ~ 1000
+splitHeadZombiesSpawnWeight = 12
+#Spawn weight for Mutant Brutes (higher = more common, 0 = no natural spawning, needs a world restart) | default: 5
+# Default: 5
+# Range: 0 ~ 1000
+mutantBrutesSpawnWeight = 5
+#Spawn weight for Rotten Mutants (higher = more common, 0 = no natural spawning, needs a world restart) | default: 12
+# Default: 12
+# Range: 0 ~ 1000
+rottenMutantsSpawnWeight = 12
+#Spawn weight for Mutant Zombies (higher = more common, 0 = no natural spawning, needs a world restart) | default: 14
+# Default: 14
+# Range: 0 ~ 1000
+mutantZombiesSpawnWeight = 14
+#If true, Spitters will break logs and leaves in their path | default: false
+spittersBreakLogsAndLeavesAroundThem = false
+#If true, Zombie Brutes will break logs and leaves in their path | default: false
+zombieBrutesBreakLogsAndLeavesAroundThem = false
+#If true, Mutant Brutes will break logs and leaves in their path | default: false
+mutantBrutesBreakLogsAndLeavesAroundThem = false
+#If true, Zombie Brutes will charge at their target from a distance | default: true
+zombieBrutesCharge = true
+#Only when using the mod Sable: Ragdolls: these mobs die normally instead of falling as a ragdoll.
+#Mob names: blister_zombie, crawler, mutant_brute, mutant_zombie, rotten_mutant, spitter, split_head_zombie, zombie_brute.
+#The Mutant Brute is made of many parts and rolls around a lot as a ragdoll. Without Entity Model Features
+#(or with the built-in animation pack turned off) the other big mobs do too, add them here if that bothers you.
+#| default: ["mutant_brute"]
+noRagdollMobs = ["mutant_brute"]

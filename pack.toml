@@ -1,12 +1,12 @@
 name = "Create Pack"
 author = "Remi Nyborg"
-version = "0.1.0"
+version = "0.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0e34fe5f7f58ada8b4df48d62f72ea8a68d01c95d1c685770c65f9e4ada10f2f"
+hash = "83491f69e9b02feac568eac3886da40d0555c1003f7a7cc30a241a64f2d821c4"
 
 [versions]
 minecraft = "1.21.1"

@@ -24,6 +24,12 @@ so test before pushing.
 - Changing the Minecraft or NeoForge version means changing `pack.toml`,
   `server/compose.yaml`, `client/mmc-pack.json`, `README.md` and every player's Prism instance.
 
+- `mods/zombie-stages-*.jar` is our own mod and is committed as a file. It holds
+  the stage commands, drops, broadcasts and server description. Its rules also
+  depend on `config/incontrol/spawn.json` and
+  `config/zombieapocalypseaddon-common.toml`, so change them together.
+- Files players may change themselves have `preserve = true` in `index.toml`.
+
 ## Testing
 
 Run `packwiz serve` and point a Prism test instance at

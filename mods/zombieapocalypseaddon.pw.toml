@@ -1,0 +1,13 @@
+name = "ZombieApocalypseAddon"
+filename = "zombieapocalypseaddon-2.14.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e3b1554ead3a4604c8f3d188586d58051ebe865d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10563378
+project-id = 1497600

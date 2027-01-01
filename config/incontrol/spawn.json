@@ -1,0 +1,458 @@
+[
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager",
+      "mutantszombies:crawler",
+      "mutantszombies:spitter",
+      "mutantszombies:blister_zombie",
+      "mutantszombies:split_head_zombie",
+      "mutantszombies:zombie_brute",
+      "mutantszombies:mutant_zombie",
+      "mutantszombies:mutant_brute",
+      "mutantszombies:rotten_mutant"
+    ],
+    "maxdist": 63,
+    "result": "deny"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager",
+      "mutantszombies:crawler",
+      "mutantszombies:spitter",
+      "mutantszombies:blister_zombie",
+      "mutantszombies:split_head_zombie",
+      "mutantszombies:zombie_brute",
+      "mutantszombies:mutant_zombie",
+      "mutantszombies:mutant_brute",
+      "mutantszombies:rotten_mutant"
+    ],
+    "mindist": 101,
+    "result": "deny"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_1",
+    "spawntype": "event",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_1",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "maxcount": {
+      "amount": 6,
+      "mob": [
+        "minecraft:zombie",
+        "minecraft:husk",
+        "minecraft:drowned",
+        "minecraft:zombie_villager"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_2",
+    "spawntype": "event",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_2",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "maxcount": {
+      "amount": 12,
+      "mob": [
+        "minecraft:zombie",
+        "minecraft:husk",
+        "minecraft:drowned",
+        "minecraft:zombie_villager"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_3",
+    "spawntype": "event",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_3",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "maxcount": {
+      "amount": 20,
+      "mob": [
+        "minecraft:zombie",
+        "minecraft:husk",
+        "minecraft:drowned",
+        "minecraft:zombie_villager"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_3",
+    "mob": [
+      "mutantszombies:crawler"
+    ],
+    "maxcount": {
+      "amount": 3,
+      "mob": [
+        "mutantszombies:crawler"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_4",
+    "spawntype": "event",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_4",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "maxcount": {
+      "amount": 30,
+      "mob": [
+        "minecraft:zombie",
+        "minecraft:husk",
+        "minecraft:drowned",
+        "minecraft:zombie_villager"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_4",
+    "mob": [
+      "mutantszombies:crawler"
+    ],
+    "maxcount": {
+      "amount": 4,
+      "mob": [
+        "mutantszombies:crawler"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_4",
+    "mob": [
+      "mutantszombies:spitter",
+      "mutantszombies:blister_zombie",
+      "mutantszombies:split_head_zombie",
+      "mutantszombies:zombie_brute"
+    ],
+    "maxcount": {
+      "amount": 4,
+      "mob": [
+        "mutantszombies:spitter",
+        "mutantszombies:blister_zombie",
+        "mutantszombies:split_head_zombie",
+        "mutantszombies:zombie_brute"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_5",
+    "spawntype": "event",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_5",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "maxcount": {
+      "amount": 40,
+      "mob": [
+        "minecraft:zombie",
+        "minecraft:husk",
+        "minecraft:drowned",
+        "minecraft:zombie_villager"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_5",
+    "mob": [
+      "mutantszombies:crawler"
+    ],
+    "maxcount": {
+      "amount": 5,
+      "mob": [
+        "mutantszombies:crawler"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_5",
+    "mob": [
+      "mutantszombies:spitter",
+      "mutantszombies:blister_zombie",
+      "mutantszombies:split_head_zombie",
+      "mutantszombies:zombie_brute"
+    ],
+    "maxcount": {
+      "amount": 6,
+      "mob": [
+        "mutantszombies:spitter",
+        "mutantszombies:blister_zombie",
+        "mutantszombies:split_head_zombie",
+        "mutantszombies:zombie_brute"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_5",
+    "mob": [
+      "mutantszombies:mutant_zombie",
+      "mutantszombies:mutant_brute",
+      "mutantszombies:rotten_mutant"
+    ],
+    "maxcount": {
+      "amount": 3,
+      "mob": [
+        "mutantszombies:mutant_zombie",
+        "mutantszombies:mutant_brute",
+        "mutantszombies:rotten_mutant"
+      ],
+      "perplayer": true
+    },
+    "result": "default"
+  },
+  {
+    "when": "position",
+    "dimension": "minecraft:overworld",
+    "hostile": true,
+    "result": "deny"
+  },
+  {
+    "when": "finalize",
+    "dimension": "minecraft:overworld",
+    "spawntype": "reinforcement",
+    "maxdist": 63,
+    "result": "deny"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "mob": [
+      "minecraft:wither",
+      "minecraft:ender_dragon"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_1",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_2",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_3",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_3",
+    "mob": [
+      "mutantszombies:crawler"
+    ],
+    "followrangeset": 128,
+    "result": "default"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_4",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_4",
+    "mob": [
+      "mutantszombies:crawler",
+      "mutantszombies:spitter",
+      "mutantszombies:blister_zombie",
+      "mutantszombies:split_head_zombie",
+      "mutantszombies:zombie_brute"
+    ],
+    "followrangeset": 128,
+    "result": "default"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_5",
+    "mob": [
+      "minecraft:zombie",
+      "minecraft:husk",
+      "minecraft:drowned",
+      "minecraft:zombie_villager"
+    ],
+    "result": "default"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "phase": "zs_5",
+    "mob": [
+      "mutantszombies:crawler",
+      "mutantszombies:spitter",
+      "mutantszombies:blister_zombie",
+      "mutantszombies:split_head_zombie",
+      "mutantszombies:zombie_brute",
+      "mutantszombies:mutant_zombie",
+      "mutantszombies:mutant_brute",
+      "mutantszombies:rotten_mutant"
+    ],
+    "followrangeset": 128,
+    "result": "default"
+  },
+  {
+    "when": "onjoin",
+    "dimension": "minecraft:overworld",
+    "hostile": true,
+    "result": "deny"
+  }
+]

@@ -1,0 +1,13 @@
+name = "Mutants and Zombies"
+filename = "MutantsZombies-2.1.0-NeoForge-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bb2b683c41344af4de935fb636d9292b797aad9d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10228816
+project-id = 1204883

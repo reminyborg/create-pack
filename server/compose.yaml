@@ -7,6 +7,7 @@ services:
     stop_grace_period: 2m
     ports:
       - "${HOST_PORT:-25565}:25565"
+      - "${VOICE_PORT:-24454}:24454/udp" # Simple Voice Chat
     environment:
       EULA: "${EULA:?Read https://aka.ms/MinecraftEULA and set EULA=TRUE in .env}"
       TYPE: NEOFORGE
@@ -14,7 +15,15 @@ services:
       VERSION: "1.21.1"
       NEOFORGE_VERSION: "21.1.269"
       PACKWIZ_URL: "${PACKWIZ_URL:?Set the raw URL of pack.toml in .env}"
-      MEMORY: "${MEMORY:-6G}"
+      MEMORY: "${MEMORY:-10G}"
+      # The zombiestages mod replaces this text with the current stage.
+      MOTD: "STEAM & DECAY"
+      ICON: "https://raw.githubusercontent.com/reminyborg/create-pack/main/server/server-icon.png"
+      DIFFICULTY: normal
+      ALLOW_FLIGHT: "TRUE" # gliders and airships get players kicked without it
+      VIEW_DISTANCE: "10"
+      SIMULATION_DISTANCE: "10" # never below 8: zombies walk in from up to 100 blocks
+      SPAWN_PROTECTION: "0"
       ONLINE_MODE: "TRUE"
       ENABLE_WHITELIST: "TRUE"
       ENFORCE_WHITELIST: "TRUE"

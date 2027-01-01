@@ -1,0 +1,13 @@
+name = "Callable Horses"
+filename = "callablehorses-neoforge-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "32b368384c60e390eae87dc67351359aa58ef694"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8589741
+project-id = 331746
