@@ -1,0 +1,13 @@
+name = "Create Big Cannons: Advanced Rocket Technologies"
+filename = "cbcatfix-1.2.0.89.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZRVMkNDQ/versions/Wr3QRdvh/cbcatfix-1.2.0.89.jar"
+hash-format = "sha512"
+hash = "ceedb253f00962604b4a3d8a6e0fe3d590c5ff3c8832ee4950f4db8cee3a5ff71b167bdcdafd4a250eee01579b5fb4cce40eac0e35e23a2902ee96fbf9222679"
+
+[update]
+[update.modrinth]
+mod-id = "ZRVMkNDQ"
+version = "Wr3QRdvh"
