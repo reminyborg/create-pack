@@ -492,11 +492,6 @@ hash = "84fd12a30b0fecc1df5c03b6ec1bcbd6263211e65e17f24075a54773af6bfaff"
 metafile = true
 
 [[files]]
-file = "mods/better-horses-saddle-packs-horse-backpacks.pw.toml"
-hash = "b888234e97767cff6769fdb6fb80c46113a3762e303dca5330594ee4a4c052e2"
-metafile = true
-
-[[files]]
 file = "mods/better-village.pw.toml"
 hash = "e86098eaa2e7d9ae6602787711615a5c6ec7ecddd3dc36acbd36c2532ee95757"
 metafile = true
