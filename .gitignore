@@ -1,0 +1,6 @@
+.DS_Store
+server/.env
+server/data/
+server/backups/
+*.mrpack
+/dist/

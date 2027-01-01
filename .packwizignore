@@ -1,0 +1,9 @@
+/server/
+/AGENTS.md
+/CLAUDE.md
+/README.md
+/.gitattributes
+/.gitignore
+*.mrpack
+/client/
+/dist/
