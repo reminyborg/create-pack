@@ -6,7 +6,7 @@ services:
     restart: unless-stopped
     stop_grace_period: 2m
     ports:
-      - "25565:25565"
+      - "${HOST_PORT:-25565}:25565"
     environment:
       EULA: "${EULA:?Read https://aka.ms/MinecraftEULA and set EULA=TRUE in .env}"
       TYPE: NEOFORGE
