@@ -497,8 +497,8 @@ hash = "b888234e97767cff6769fdb6fb80c46113a3762e303dca5330594ee4a4c052e2"
 metafile = true
 
 [[files]]
-file = "mods/better-village-neoforge.pw.toml"
-hash = "14fc298432c296bfd4fbfd542290d305e9f58c8281310e681009de49f20f8c75"
+file = "mods/better-village.pw.toml"
+hash = "e86098eaa2e7d9ae6602787711615a5c6ec7ecddd3dc36acbd36c2532ee95757"
 metafile = true
 
 [[files]]
@@ -563,7 +563,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
-hash = "388f202e0ab2a2cc56eed792500ec92a3cdc651947203510455e8fc5cdd41569"
+hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
 metafile = true
 
 [[files]]
@@ -588,7 +588,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-design-n-decor.pw.toml"
-hash = "1c4ef917261df03afd366b0c34307ee0fa06374b52b8e88378ce7205ab58d4e1"
+hash = "e05bc0c3ee97da0dfcf9dabd3c3eaee0e90819091ead3f500ddc3b1caf77fe54"
 metafile = true
 
 [[files]]
@@ -797,8 +797,8 @@ hash = "562bc572ab8ffd96ed9b7b354aed4284cd99f8e2ca96d4cf905e9d7349a0f72e"
 metafile = true
 
 [[files]]
-file = "mods/library-ferret-neoforge.pw.toml"
-hash = "6568975091d861763aac4c0fe03863e9659f9944308b2ab941472b887b023a05"
+file = "mods/library-ferret.pw.toml"
+hash = "599c8c37e60b9f1fbfb29d10eb9ede3d174b72287b9fbe407e90b6417a27a441"
 metafile = true
 
 [[files]]
@@ -808,7 +808,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithosphere.pw.toml"
-hash = "fe616bbfbfb8c65ec4672ca62e628b6c54d2901f8f2604f86bf270164b9cb77c"
+hash = "9d085cf4bb5c79e6ddd97834b369b367dbb8b981eb77176559665e8aa9c62c02"
 metafile = true
 
 [[files]]
@@ -1008,7 +1008,7 @@ metafile = true
 
 [[files]]
 file = "mods/structory.pw.toml"
-hash = "411be936c8db5e39300bcafaa7707b236d9a6bbaaf2171879b56b19d5ceea6ca"
+hash = "3c4da8a221086153d491104bba4fd8796dac92d5c3e0b2dc111a6c5d53b65484"
 metafile = true
 
 [[files]]
@@ -1022,13 +1022,13 @@ hash = "bbbc01c1738448c25664f5f6306ae0a4e90ab484d09c1666053e5378f480fddd"
 metafile = true
 
 [[files]]
-file = "mods/vanillabackport-x-farmers-delight-compat.pw.toml"
-hash = "e916e3b468e23020992b4e76e435ff4e6541f0df8c2eae80a30dbca918816276"
+file = "mods/vanillabackport.pw.toml"
+hash = "0cca3b8902efba386b8883fba95f87f336b2dd85a69bc9230cdd8c7eaae999f3"
 metafile = true
 
 [[files]]
-file = "mods/vanillabackport.pw.toml"
-hash = "0cca3b8902efba386b8883fba95f87f336b2dd85a69bc9230cdd8c7eaae999f3"
+file = "mods/vb-x-fd-compat.pw.toml"
+hash = "7cf3d56ebb454200d2932ebece1634ee8ef37478983741a2ec9570b0857f7e5d"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "VanillaBackport X Farmer's Delight Compat"
+filename = "Vanilla-Backport-X-Farmer's-Delight-Compat.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9hQ0bCbc/versions/w5TZD7od/Vanilla-Backport-X-Farmer%27s-Delight-Compat.jar"
+hash-format = "sha512"
+hash = "41a49a0883e0c9bb8bf15bad5931db0a2dcd860f89981d1e1c48822500f74c28d417ef4e3af9ff2b0d8452ff6fff880565f0a334118633fc64c5c235da8dc3d7"
+
+[update]
+[update.modrinth]
+mod-id = "9hQ0bCbc"
+version = "w5TZD7od"

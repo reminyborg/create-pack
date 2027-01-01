@@ -1,13 +1,13 @@
 name = "Lithosphere"
-filename = "lithosphere 1.6 17.06.2025 (1.20.5 - 1.21.5).jar"
+filename = "lithosphere-1.6.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "320637e4777e721ab19524f6f15dcbb90c5a0dc3"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/iv9jp2k9/versions/zDWIbSdr/lithosphere-1.6.jar"
+hash-format = "sha512"
+hash = "8b61df3581e442e99264f8e972f95bf185e8cc6b0e79f2aa5eb3b18b181753987dd76aceddafab61efbe314a6c66b1a32da4a8ead9cf2aa70b0ae5467b0a2301"
 
 [update]
-[update.curseforge]
-file-id = 6670767
-project-id = 995122
+[update.modrinth]
+mod-id = "iv9jp2k9"
+version = "zDWIbSdr"
