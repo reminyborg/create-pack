@@ -907,6 +907,11 @@ hash = "55ef06345f5e222d564229ff9a2ee536d048d9ac2833de71d887d44b4dafd818"
 metafile = true
 
 [[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "f4043906ffe41d93ed6a558d80242f1c277674b9d0435592f73084daf6841f7a"
+metafile = true
+
+[[files]]
 file = "mods/platform.pw.toml"
 hash = "529739eddc795f4dec97e0bbd1eda3f03112945e7686368e384dd8ea09d4e1d0"
 metafile = true
@@ -1097,7 +1102,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10.zip.txt"
-hash = "3506e520dbc53e9a06fd7ace11bafcc24df486e8765d2c471f791738a2042bb7"
+hash = "571a0539156a412a815342c50c0331a6dd17c92ef49bfcde92c28ca520928bee"
 preserve = true
 
 [[files]]
