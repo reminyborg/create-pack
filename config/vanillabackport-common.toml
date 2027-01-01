@@ -138,7 +138,7 @@
 	#allow Nautilus to spawn naturally
 	has_nautilus = true
 	#allow Zombie Horses to spawn naturally
-	has_zombie_horses = true
+	has_zombie_horses = false
 	#chance for a drowned to spawn riding a nautilus
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0

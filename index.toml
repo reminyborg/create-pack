@@ -432,7 +432,7 @@ hash = "1504e01568c8f039b6b071e3b0fb5e83b07a93a764595cce38963131495bc471"
 
 [[files]]
 file = "config/vanillabackport-common.toml"
-hash = "b8dfa4b94428c0a3d33594242ddee2115e8d27e72c74e7c20963b6f978f673b9"
+hash = "efbad82ee64ede1f41ab3dac90022e34b84f10a45e33c410e47af9118054fc15"
 
 [[files]]
 file = "config/vista-common.toml"
